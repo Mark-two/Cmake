@@ -1,0 +1,3 @@
+C:/Users/kang/Documents/VSCode/Cmake/build/CMakeFiles/hello.dir
+C:/Users/kang/Documents/VSCode/Cmake/build/CMakeFiles/edit_cache.dir
+C:/Users/kang/Documents/VSCode/Cmake/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/kang/Documents/VSCode/Cmake/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/hello.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\hello.dir\\src\\main.cpp.obj -c C:\\Users\\kang\\Documents\\VSCode\\Cmake\\src\\main.cpp",
+  "file": "C:/Users/kang/Documents/VSCode/Cmake/src/main.cpp",
+  "output": "CMakeFiles/hello.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/kang/Documents/VSCode/Cmake/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/hello.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\hello.dir\\src\\test1.cpp.obj -c C:\\Users\\kang\\Documents\\VSCode\\Cmake\\src\\test1.cpp",
+  "file": "C:/Users/kang/Documents/VSCode/Cmake/src/test1.cpp",
+  "output": "CMakeFiles/hello.dir/src/test1.cpp.obj"
+},
+{
+  "directory": "C:/Users/kang/Documents/VSCode/Cmake/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/hello.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\hello.dir\\src\\test2.cpp.obj -c C:\\Users\\kang\\Documents\\VSCode\\Cmake\\src\\test2.cpp",
+  "file": "C:/Users/kang/Documents/VSCode/Cmake/src/test2.cpp",
+  "output": "CMakeFiles/hello.dir/src/test2.cpp.obj"
+}
+]
